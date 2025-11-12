@@ -1,0 +1,120 @@
+Wireframes for CyberSec Hub
+
+Page 1: Home Page (index.html) - (Applies to all pages)
+
+The header and footer are consistent across all pages.
+
++------------------------------------------------------+
+| Header (Sticky)                                      |
+| [Logo]  [Nav: Home | Threats | Tips]    |
++------------------------------------------------------+
+|                                                      |
+|                   [Hero Section]                     |
+|            <h1>Welcome to CyberSec Hub</h1>         |
+|         [A short tagline about online safety]        |
+|                                                      |
++------------------------------------------------------+
+|                                                      |
+| Main Content                                         |
+| <h2>Your Guide to Digital Safety</h2>               |
+| [Introductory paragraph text...]                     |
+| [Image: "Secure computer"]                           |
+|                                                      |
++------------------------------------------------------+
+|                                                      |
+| Footer                                               |
+|                                                      |
++------------------------------------------------------+
+
+Page 2: Threats Page (threats.html)
+
++------------------------------------------------------+
+| Header (Sticky)                                      |
++------------------------------------------------------+
+|                                                      |
+| Main Content                                         |
+| <h1>Common Cybersecurity Threats</h1>                |
+|                                                      |
+| [Flexbox Container: 3 Cards in a Row]                |
+| +------------+ +------------+ +------------+         |
+| | Card 1     | | Card 2     | | Card 3     |         |
+| | [Img]      | | [Img]      | | [Img]      |         |
+| | <h3>Phishing</h3> | <h3>Malware</h3>  | <h3>Ransomware</h3> |
+| | [Text...]  | | [Text...]  | | [Text...]  |         |
+| +------------+ +------------+ +------------+         |
+|                                                      |
++------------------------------------------------------+
+|                                                      |
+| Footer                                               |
+|                                                      |
++------------------------------------------------------+
+
+Page 3: Tips Page (tips.html)
+
+Uses the same Header and Footer.
+
++------------------------------------------------------+
+| Header (Sticky)                                      |
++------------------------------------------------------+
+|                                                      |
+| Main Content                                         |
+| <h1>How to Stay Safe Online</h1>                     |
+|                                                      |
+| <article>                                            |
+|   <h2>Actionable Tips</h2>                           |
+|   <ul>                                               |
+|     <li>Use Strong Passwords</li>                    |
+|     <li>Enable 2-Factor Auth</li>                    |
+|     <li>Update Your Software</li>                    |
+|     [...more tips]                                   |
+|   </ul>                                              |
+| </article>                                           |
+|                                                      |
++------------------------------------------------------+
+|                                                      |
+| Footer                                               |
+|                                                      |
++------------------------------------------------------+
+
+
+Requirements Statement
+
+    Create effective wireframes:
+        Location: wireframes.md
+
+        Detail: This file provides a simple, text-based block diagram for all three pages (Home, Threats, Tips), 
+        outlining the consistent header/footer structure and the unique main content for each page.
+
+    Create a basic web page:
+        Location: index.html, threats.html, tips.html
+
+        Detail: All three HTML files are complete web pages with the <!DOCTYPE>, <html>, <head>, and <body> structure. 
+        They are linked to a common style.css file and include semantic tags like <header>, <nav>, <main>, and <footer>.
+
+    Use positioning techniques:
+        Location: style.css (line 33, in the header rule)
+
+        Detail: position: sticky; is applied to the <header> element. This keeps the navigation bar "stuck" to the top of 
+        the viewport as the user scrolls, providing a modern positioning technique that enhances usability.
+
+    Apply media queries:
+        Location: style.css (lines 118-132)
+
+        Detail: A media query (@media (max-width: 768px)) is used to create a responsive layout for mobile devices.
+        On smaller screens, this query changes the nav and the threats-container (the flexbox cards) 
+        to flex-direction: column, stacking them vertically for easy reading.
+
+    Establish an independent flow using Flexbox:
+
+        Location: style.css (line 45 for nav ul and line 85 for .threats-container)
+        Detail: Flexbox is used in two key places:
+            Navigation: display: flex is applied to the nav ul to turn the vertical list of links into a horizontal menu bar.
+            Cards: display: flex is applied to the .threats-container on the threats.html page to arrange the content cards 
+            in a clean, flexible row.
+
+    Make the page look good with images, font and colours:
+
+    Location: style.css and all html files.
+        Colo"u"rs have been added throughout to make a cohesive and professional theme.
+        Font: Standard professional font used throughout.
+        Images: Placeholder images from placehold.co are used in index.html and threats.html, demonstrating where real images would go.
